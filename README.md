@@ -119,9 +119,9 @@ sequenceDiagram
 
 ## 📸 Preview
 
-![Bot Demo](https://user-images.githubusercontent.com/00000000/discord-video-demo.gif)
+<img width="610" height="494" alt="2025-09-25_18-31" src="https://github.com/user-attachments/assets/9ed029e3-4b57-4c69-a3a4-d1dd0e4f15b4" />
 
-*(Replace with your actual demo gif or screenshot)*
+<img width="690" height="729" alt="2025-09-25_18-31_1" src="https://github.com/user-attachments/assets/4794cfa9-f957-45dc-8ff7-5671fa56e701" />
 
 ---
 
